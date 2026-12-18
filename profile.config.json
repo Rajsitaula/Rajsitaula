@@ -17,8 +17,8 @@
       { "tokens": [["kw", "export default"], ["punc", " {"]] },
       { "tokens": [["key", "  name"], ["punc", ": "], ["str", "\"Raj Sitaula\""], ["punc", ","]] },
       { "tokens": [["key", "  role"], ["punc", ": "], ["str", "\"Full-Stack Developer\""], ["punc", ","]] },
-      { "tokens": [["key", "  stack"], ["punc", ": ["], ["str", "\"TS\""], ["punc", ", "], ["str", "\"React\""], ["punc", ", "], ["str", "\"PHP\""], ["punc", "],"]] },
-      { "tokens": [["key", "  exploring"], ["punc", ": ["], ["str", "\"Rust\""], ["punc", ", "], ["str", "\"Kotlin\""], ["punc", "],"]] },
+      { "tokens": [["key", "  stack"], ["punc", ": ["], ["str", "\"TS\""], ["punc", ", "], ["str", "\"SvelteKit\""], ["punc", ", "], ["str", "\"PHP\""], ["punc", "],"]] },
+      { "tokens": [["key", "  systems"], ["punc", ": ["], ["str", "\"Rust\""], ["punc", ", "], ["str", "\"Kotlin\""], ["punc", ", "], ["str", "\"Py\""], ["punc", "],"]] },
       { "tokens": [["key", "  study"], ["punc", ": "], ["str", "\"B.S. CS @ UoPeople\""], ["punc", ","]] },
       { "tokens": [["key", "  shipping"], ["punc", ": "], ["bool", "true"], ["punc", ", "], ["cmt", "// consistently"]] },
       { "tokens": [["punc", "}"]] }
@@ -28,7 +28,7 @@
     {
       "icon": "web",
       "title": "Full-Stack Web",
-      "line1": "Modern JS/TS, React, Next.js & PHP",
+      "line1": "TypeScript, SvelteKit, React & PHP",
       "line2": "from crisp interfaces to solid APIs.",
       "accent": "indigo"
     },
@@ -42,7 +42,7 @@
     {
       "icon": "build",
       "title": "Beyond the Browser",
-      "line1": "Exploring Rust, Kotlin & puzzle games",
+      "line1": "Rust + Tauri, Kotlin, Python & games",
       "line2": "to build fast, reliable software.",
       "accent": "emerald"
     }

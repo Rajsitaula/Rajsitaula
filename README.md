@@ -70,9 +70,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,php,rust,kotlin,mysql,postgres,git,linux,docker,vscode&perline=9&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,php,rust,kotlin,mysql,postgres,git,linux,docker,vscode&perline=9&theme=light" />
-    <img alt="Tech Stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js, PHP, Rust, Kotlin, MySQL, PostgreSQL, Git, Linux, Docker, VS Code" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,php,rust,kotlin,mysql,postgres,git,linux,docker,vscode&perline=9&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Csvelte%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp%2Cpy%2Crust%2Ckotlin%2Ctauri%2Cprisma%2Csupabase%2Cdocker%2Cgit%2Clinux&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Csvelte%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp%2Cpy%2Crust%2Ckotlin%2Ctauri%2Cprisma%2Csupabase%2Cdocker%2Cgit%2Clinux&perline=10&theme=light" />
+    <img alt="Tech Stack: HTML, CSS, JavaScript, TypeScript, SvelteKit, React, Next.js, Tailwind CSS, Vite, Node.js, PHP, Python, Rust, Kotlin, Tauri, Prisma, Supabase, Docker, Git, Linux" src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Csvelte%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp%2Cpy%2Crust%2Ckotlin%2Ctauri%2Cprisma%2Csupabase%2Cdocker%2Cgit%2Clinux&perline=10&theme=light" />
   </picture>
 </div>
 
