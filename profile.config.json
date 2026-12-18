@@ -1,0 +1,125 @@
+{
+  "username": "Rajsitaula",
+  "name": "Raj Sitaula",
+  "pronouns": "he/him",
+  "statusBadge": "OPEN TO COLLABORATE  ·  NEPAL (UTC+05:45)",
+  "role": "Full-Stack Web Developer & CS Student",
+  "bioLine1": "Building fast web apps, clean APIs & interactive products.",
+  "bioLine2": "B.S. in Computer Science @ University of the People.",
+  "heroTags": [
+    "Full-Stack Web",
+    "Rust & Systems",
+    "Game Dev"
+  ],
+  "codeCard": {
+    "filename": "raj.config.ts",
+    "lines": [
+      { "tokens": [["kw", "export default"], ["punc", " {"]] },
+      { "tokens": [["key", "  name"], ["punc", ": "], ["str", "\"Raj Sitaula\""], ["punc", ","]] },
+      { "tokens": [["key", "  role"], ["punc", ": "], ["str", "\"Full-Stack Developer\""], ["punc", ","]] },
+      { "tokens": [["key", "  stack"], ["punc", ": ["], ["str", "\"TS\""], ["punc", ", "], ["str", "\"React\""], ["punc", ", "], ["str", "\"PHP\""], ["punc", "],"]] },
+      { "tokens": [["key", "  exploring"], ["punc", ": ["], ["str", "\"Rust\""], ["punc", ", "], ["str", "\"Kotlin\""], ["punc", "],"]] },
+      { "tokens": [["key", "  study"], ["punc", ": "], ["str", "\"B.S. CS @ UoPeople\""], ["punc", ","]] },
+      { "tokens": [["key", "  shipping"], ["punc", ": "], ["bool", "true"], ["punc", ", "], ["cmt", "// consistently"]] },
+      { "tokens": [["punc", "}"]] }
+    ]
+  },
+  "focusAreas": [
+    {
+      "icon": "web",
+      "title": "Full-Stack Web",
+      "line1": "Modern JS/TS, React, Next.js & PHP",
+      "line2": "from crisp interfaces to solid APIs.",
+      "accent": "indigo"
+    },
+    {
+      "icon": "cs",
+      "title": "CS Foundations",
+      "line1": "Computer Science @ UoPeople —",
+      "line2": "grounded in systems & clean design.",
+      "accent": "sky"
+    },
+    {
+      "icon": "build",
+      "title": "Beyond the Browser",
+      "line1": "Exploring Rust, Kotlin & puzzle games",
+      "line2": "to build fast, reliable software.",
+      "accent": "emerald"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "glassdrift",
+      "title": "GlassDrift",
+      "badge": "Active Build",
+      "line1": "Fast-moving Rust project focused on",
+      "line2": "performance and clean systems architecture.",
+      "language": "Rust",
+      "langColor": "#dea584",
+      "meta": "37+ commits recently",
+      "url": "https://github.com/Rajsitaula"
+    },
+    {
+      "slug": "maze-paint",
+      "title": "Ultimate Maze Paint",
+      "badge": "Published",
+      "line1": "Fresh twist on maze puzzles: swipe to slide",
+      "line2": "and paint every tile past walls & traps.",
+      "language": "Game Dev",
+      "langColor": "#a855f7",
+      "meta": "Interactive Puzzle",
+      "url": "https://github.com/Rajsitaula/ultimate-maze-paint-privacy"
+    },
+    {
+      "slug": "pcrpro",
+      "title": "PCRPro",
+      "badge": "Full-Stack",
+      "line1": "Web platform built with PHP and modern",
+      "line2": "frontend workflows for reliable operations.",
+      "language": "PHP",
+      "langColor": "#777bb4",
+      "meta": "Web Application",
+      "url": "https://github.com/Rajsitaula"
+    },
+    {
+      "slug": "license-check",
+      "title": "License Print Check",
+      "badge": "Open Source",
+      "line1": "Lightweight web utility to search and",
+      "line2": "verify license print status in seconds.",
+      "language": "HTML / JS",
+      "langColor": "#e34c26",
+      "meta": "Public Repo",
+      "url": "https://github.com/Rajsitaula/license-print-check"
+    }
+  ],
+  "metricsFallback": {
+    "yearlyContributions": 467,
+    "totalRepos": 33,
+    "recentCommits30d": 52,
+    "activeRepos30d": 6,
+    "updatedLabel": "Dec 2026",
+    "monthlyContributions": [
+      { "label": "Jan", "count": 4 },
+      { "label": "Feb", "count": 6 },
+      { "label": "Mar", "count": 8 },
+      { "label": "Apr", "count": 10 },
+      { "label": "May", "count": 14 },
+      { "label": "Jun", "count": 42 },
+      { "label": "Jul", "count": 28 },
+      { "label": "Aug", "count": 46 },
+      { "label": "Sep", "count": 64 },
+      { "label": "Oct", "count": 78 },
+      { "label": "Nov", "count": 115 },
+      { "label": "Dec", "count": 52 }
+    ],
+    "languages": [
+      { "name": "JavaScript / TS", "percent": 32, "color": "#3178c6" },
+      { "name": "HTML / CSS", "percent": 24, "color": "#e34c26" },
+      { "name": "PHP", "percent": 18, "color": "#777bb4" },
+      { "name": "Rust", "percent": 16, "color": "#dea584" },
+      { "name": "Kotlin", "percent": 10, "color": "#a97bff" }
+    ]
+  },
+  "footerText": "Crafted with care in Nepal  ·  Always learning, always shipping."
+}

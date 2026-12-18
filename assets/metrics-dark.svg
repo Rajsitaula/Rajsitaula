@@ -1,0 +1,97 @@
+<svg width="850" height="244" viewBox="0 0 850 244" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Activity &amp; Language Footprint">
+  <defs>
+    <linearGradient id="mCardBg" x1="0" y1="0" x2="0" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#121822"/>
+      <stop offset="100%" stop-color="#0e131b"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="26" y1="0" x2="470" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="128" x2="0" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.01"/>
+    </linearGradient>
+    <clipPath id="stackBarClip">
+      <rect x="535" y="44" width="292" height="9" rx="4.5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: Activity & Momentum -->
+  <rect x="1" y="1" width="496" height="242" rx="14" fill="url(#mCardBg)" stroke="#263142" stroke-width="1.15"/>
+  <text x="22" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#6e7b8e">ACTIVITY &amp; MOMENTUM</text>
+  <text x="474" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#6e7b8e">Updated Dec 2026</text>
+
+  <!-- 3 KPI Mini-Tiles -->
+  <g>
+    <rect x="22" y="42" width="144" height="62" rx="10" fill="#161e2b" stroke="#243043" stroke-width="1"/>
+    <text x="36" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#34d399">474</text>
+    <text x="36" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#9aa6b8">Contributions (12m)</text>
+
+    <rect x="176" y="42" width="144" height="62" rx="10" fill="#161e2b" stroke="#243043" stroke-width="1"/>
+    <text x="190" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#f0f6fc">33</text>
+    <text x="190" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#9aa6b8">Total Repositories</text>
+
+    <rect x="330" y="42" width="144" height="62" rx="10" fill="#161e2b" stroke="#243043" stroke-width="1"/>
+    <text x="344" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#38bdf8">105</text>
+    <text x="344" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#9aa6b8">30d · 10 repos</text>
+  </g>
+
+  <!-- 12-Month Momentum Chart -->
+  <line x1="22" y1="132" x2="474" y2="132" stroke="#202a3a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="22" y1="168" x2="474" y2="168" stroke="#202a3a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="22" y1="204" x2="474" y2="204" stroke="#202a3a" stroke-width="1"/>
+
+  <path d="M 26.0 204.0 C 32.7 204.0, 52.9 204.0, 66.4 204.0 C 79.8 204.0, 93.3 204.0, 106.7 204.0 C 120.2 203.8, 133.6 203.5, 147.1 202.7 C 160.5 201.9, 174.0 202.7, 187.5 199.4 C 200.9 193.6, 214.4 168.4, 227.8 168.0 C 241.3 168.0, 254.7 194.6, 268.2 196.8 C 281.6 196.8, 295.1 188.7, 308.5 181.1 C 322.0 173.5, 335.5 159.1, 348.9 151.0 C 362.4 142.9, 375.8 135.8, 389.3 132.7 C 402.7 132.0, 416.2 132.0, 429.6 132.0 C 443.1 136.9, 463.3 157.1, 470.0 162.1 L 470.0 204.0 L 26.0 204.0 Z" fill="url(#areaGrad)"/>
+  <path d="M 26.0 204.0 C 32.7 204.0, 52.9 204.0, 66.4 204.0 C 79.8 204.0, 93.3 204.0, 106.7 204.0 C 120.2 203.8, 133.6 203.5, 147.1 202.7 C 160.5 201.9, 174.0 202.7, 187.5 199.4 C 200.9 193.6, 214.4 168.4, 227.8 168.0 C 241.3 168.0, 254.7 194.6, 268.2 196.8 C 281.6 196.8, 295.1 188.7, 308.5 181.1 C 322.0 173.5, 335.5 159.1, 348.9 151.0 C 362.4 142.9, 375.8 135.8, 389.3 132.7 C 402.7 132.0, 416.2 132.0, 429.6 132.0 C 443.1 136.9, 463.3 157.1, 470.0 162.1" fill="none" stroke="url(#lineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="429.6" cy="132.0" r="5.5" fill="#34d399" opacity="0.22"/><circle cx="429.6" cy="132.0" r="3" fill="#34d399" stroke="#121822" stroke-width="1.3"/><circle cx="470.0" cy="162.1" r="5" fill="#38bdf8" opacity="0.22"/><circle cx="470.0" cy="162.1" r="2.8" fill="#38bdf8" stroke="#121822" stroke-width="1.3"/>
+  <text x="26.0" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Jan</text><text x="66.4" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Feb</text><text x="106.7" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Mar</text><text x="147.1" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Apr</text><text x="187.5" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">May</text><text x="227.8" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Jun</text><text x="268.2" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Jul</text><text x="308.5" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Aug</text><text x="348.9" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Sep</text><text x="389.3" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Oct</text><text x="429.6" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Nov</text><text x="470.0" y="225" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#6e7b8e">Dec</text>
+
+  <!-- Right Card: Language Footprint -->
+  <rect x="513" y="1" width="336" height="242" rx="14" fill="url(#mCardBg)" stroke="#263142" stroke-width="1.15"/>
+  <text x="535" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#6e7b8e">LANGUAGE FOOTPRINT</text>
+  <text x="827" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.2" fill="#6e7b8e">Public + Private</text>
+
+  <g clip-path="url(#stackBarClip)">
+    <rect x="535.00" y="44" width="125.56" height="9" fill="#e34c26"/><rect x="660.56" y="44" width="67.16" height="9" fill="#3178c6"/><rect x="727.72" y="44" width="49.64" height="9" fill="#A97BFF"/><rect x="777.36" y="44" width="32.12" height="9" fill="#3572A5"/><rect x="809.48" y="44" width="17.52" height="9" fill="#4F5D95"/>
+  </g>
+
+  <g>
+    <circle cx="541" cy="74" r="4" fill="#e34c26"/>
+    <text x="553" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">HTML</text>
+    <text x="827" y="78" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6e7b8e">43%</text>
+    <rect x="553" y="84" width="274" height="4" rx="2" fill="#1b2434"/>
+    <rect x="553" y="84" width="117.0" height="4" rx="2" fill="#e34c26" opacity="0.9"/>
+  </g>
+  <g>
+    <circle cx="541" cy="101" r="4" fill="#3178c6"/>
+    <text x="553" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">TypeScript</text>
+    <text x="827" y="105" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6e7b8e">23%</text>
+    <rect x="553" y="111" width="274" height="4" rx="2" fill="#1b2434"/>
+    <rect x="553" y="111" width="62.6" height="4" rx="2" fill="#3178c6" opacity="0.9"/>
+  </g>
+  <g>
+    <circle cx="541" cy="128" r="4" fill="#A97BFF"/>
+    <text x="553" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Kotlin</text>
+    <text x="827" y="132" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6e7b8e">17%</text>
+    <rect x="553" y="138" width="274" height="4" rx="2" fill="#1b2434"/>
+    <rect x="553" y="138" width="46.2" height="4" rx="2" fill="#A97BFF" opacity="0.9"/>
+  </g>
+  <g>
+    <circle cx="541" cy="155" r="4" fill="#3572A5"/>
+    <text x="553" y="159" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">Python</text>
+    <text x="827" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6e7b8e">11%</text>
+    <rect x="553" y="165" width="274" height="4" rx="2" fill="#1b2434"/>
+    <rect x="553" y="165" width="29.9" height="4" rx="2" fill="#3572A5" opacity="0.9"/>
+  </g>
+  <g>
+    <circle cx="541" cy="182" r="4" fill="#4F5D95"/>
+    <text x="553" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f0f6fc">PHP</text>
+    <text x="827" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6e7b8e">6%</text>
+    <rect x="553" y="192" width="274" height="4" rx="2" fill="#1b2434"/>
+    <rect x="553" y="192" width="16.3" height="4" rx="2" fill="#4F5D95" opacity="0.9"/>
+  </g>
+
+  <text x="535" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#6e7b8e">Auto-synced daily via GitHub Actions</text>
+</svg>
