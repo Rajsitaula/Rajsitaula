@@ -1,110 +1,94 @@
 <div align="center">
 
-<!-- HERO BANNER -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Raj Sitaula — Full-Stack Web Developer & CS Student" src="./assets/hero-light.svg" width="100%" />
-</picture>
-
-<br />
-
-<!-- QUICK CONNECT BAR -->
-<p align="center">
-  <a href="https://github.com/Rajsitaula"><img src="https://img.shields.io/badge/GitHub-Rajsitaula-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://instagram.com/adhidaivam"><img src="https://img.shields.io/badge/Instagram-%40adhidaivam-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://facebook.com/Adhidaivam"><img src="https://img.shields.io/badge/Facebook-Adhidaivam-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <!-- Uncomment & replace once ready:
-  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  -->
-</p>
-
-<!-- FOCUS BENTO -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/focus-light.svg" />
-  <img alt="Core Focus Areas" src="./assets/focus-light.svg" width="100%" />
+  <img alt="Raj Sitaula, Nepal. Building without permission." src="./assets/hero-light.svg" width="100%" />
 </picture>
 
 </div>
 
----
+### नमस्ते, I'm Raj 👋
 
-### Featured Work
+I'm a developer in **Nepal**, studying Computer Science at **University of the People**. I like taking something people here use every day and building it properly: typing in Nepali, checking a thesis for plagiarism, finding a school, keeping a gym log without signing up for anything.
+
+- 🔭 **Now:** growing [Akshar](https://projectakshar.org) and [GlassDrift](https://github.com/Rajsitaula/glassdrift-oss), both open source
+- 🧭 **Range:** websites and SaaS, Android apps, native Windows software, games
+- 🔒 **I care about:** privacy, software that works offline, no ads or tracking in my tools
+- 🤝 **Come say hi:** [Instagram](https://instagram.com/adhidaivam) · [Facebook](https://facebook.com/Adhidaivam) · [Buy me a momo 🥟](https://buymemomo.com/rajsitaula)
 
 <div align="center">
-  <a href="https://github.com/Rajsitaula">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-glassdrift-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-glassdrift-light.svg" />
-      <img alt="GlassDrift" src="./assets/project-glassdrift-light.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Rajsitaula/ultimate-maze-paint-privacy">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-maze-paint-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-maze-paint-light.svg" />
-      <img alt="Ultimate Maze Paint" src="./assets/project-maze-paint-light.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Rajsitaula">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-pcrpro-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-pcrpro-light.svg" />
-      <img alt="PCRPro" src="./assets/project-pcrpro-light.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/Rajsitaula/license-print-check">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-license-check-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/project-license-check-light.svg" />
-      <img alt="License Print Check" src="./assets/project-license-check-light.svg" width="49%" />
-    </picture>
-  </a>
+
+<br />
+
+### Flagship projects
+
+<a href="https://github.com/Rajsitaula/akshar">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/akshar-dark.svg" />
+  <img alt="Akshar, an open-source Nepali keyboard" src="./assets/akshar-light.svg" width="100%" />
+</picture>
+</a>
+
+<img src="https://raw.githubusercontent.com/Rajsitaula/akshar/HEAD/docs/assets/readme/typing.gif" alt="Typing in Romanized Nepali and getting Devanagari" width="49%" /> <img src="https://raw.githubusercontent.com/Rajsitaula/akshar/HEAD/docs/assets/readme/layouts.gif" alt="Switching between Nepali and English layouts" width="49%" />
+
+<img src="https://raw.githubusercontent.com/Rajsitaula/akshar/HEAD/docs/assets/readme/themes.webp" alt="Nepali themes: Everest, Dashain, Dhaka, Tihar and more" width="100%" />
+
+**[Try it in your browser](https://projectakshar.org)** · [Download the alpha](https://github.com/Rajsitaula/akshar/releases) · [Source](https://github.com/Rajsitaula/akshar) · [Wiki in English and नेपाली](https://github.com/Rajsitaula/akshar/wiki)
+
+<br />
+
+<a href="https://github.com/Rajsitaula/glassdrift-oss">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/glass-dark.svg" />
+  <img alt="GlassDrift, a liquid-glass dock for Windows" src="./assets/glass-light.svg" width="100%" />
+</picture>
+</a>
+
+<img src="https://raw.githubusercontent.com/Rajsitaula/glassdrift-oss/HEAD/docs/previews/dock-complete-in-motion.gif" alt="The GlassDrift dock with live widgets" width="100%" />
+
+<img src="https://raw.githubusercontent.com/Rajsitaula/glassdrift-oss/HEAD/docs/previews/launcher.gif" alt="The GlassDrift launcher" width="49%" /> <img src="https://raw.githubusercontent.com/Rajsitaula/glassdrift-oss/HEAD/docs/previews/quick-settings.gif" alt="GlassDrift quick settings" width="36%" />
+
+**[Download for Windows](https://github.com/Rajsitaula/glassdrift-oss/releases/latest)** · [Source](https://github.com/Rajsitaula/glassdrift-oss)
+
 </div>
 
----
-
-### Tech Stack
+<br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Csvelte%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp%2Cpy%2Crust%2Ckotlin%2Ctauri%2Cprisma%2Csupabase%2Cdocker%2Cgit%2Clinux&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Csvelte%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp%2Cpy%2Crust%2Ckotlin%2Ctauri%2Cprisma%2Csupabase%2Cdocker%2Cgit%2Clinux&perline=10&theme=light" />
-    <img alt="Tech Stack: HTML, CSS, JavaScript, TypeScript, SvelteKit, React, Next.js, Tailwind CSS, Vite, Node.js, PHP, Python, Rust, Kotlin, Tauri, Prisma, Supabase, Docker, Git, Linux" src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Csvelte%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cnodejs%2Cphp%2Cpy%2Crust%2Ckotlin%2Ctauri%2Cprisma%2Csupabase%2Cdocker%2Cgit%2Clinux&perline=10&theme=light" />
-  </picture>
+
+### Also built
+
+<a href="https://plagcheckr.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-plagcheckr-dark.svg" /><img alt="PlagCheckr" src="./assets/card-plagcheckr-light.svg" width="49%" /></picture></a>
+<a href="https://edupostnepal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-edupost-dark.svg" /><img alt="EduPostNepal" src="./assets/card-edupost-light.svg" width="49%" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mehek-dark.svg" /><img alt="Indian Mehek" src="./assets/card-mehek-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nfc-dark.svg" /><img alt="NFC Stuttgart" src="./assets/card-nfc-light.svg" width="49%" /></picture>
+<a href="https://list-my-slop.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-listmyslop-dark.svg" /><img alt="ListMySlop" src="./assets/card-listmyslop-light.svg" width="49%" /></picture></a>
+<a href="https://acaxiastudios.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-acaxia-dark.svg" /><img alt="Acaxia Studios" src="./assets/card-acaxia-light.svg" width="49%" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-convox-dark.svg" /><img alt="ConvoX" src="./assets/card-convox-light.svg" width="49%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fitness-dark.svg" /><img alt="FitnessTracker" src="./assets/card-fitness-light.svg" width="49%" /></picture>
+
 </div>
 
----
+**And a few smaller ones:** [Ultimate Maze Paint](https://github.com/Rajsitaula/ultimate-maze-paint-privacy) (maze puzzle game) · [License Print Check](https://github.com/Rajsitaula/license-print-check) (is your licence printed yet?) · PCRPro (PHP web platform)
 
-### Activity & Engineering Velocity
+<br />
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-  <img alt="GitHub Activity & Language Footprint" src="./assets/metrics-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/range-dark.svg" />
+  <img alt="A year of GitHub contributions drawn as a mountain range" src="./assets/range-light.svg" width="100%" />
 </picture>
 
-<br />
-<br />
+<br /><br />
 
-<!-- Automated daily by .github/workflows/snake.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajsitaula/Rajsitaula/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajsitaula/Rajsitaula/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Rajsitaula/Rajsitaula/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/keys-dark.svg" />
+  <img alt="Tech stack laid out as a keyboard" src="./assets/keys-light.svg" width="100%" />
 </picture>
 
 <br />
 
-<!-- FOOTER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Crafted with care in Nepal" src="./assets/footer-light.svg" width="100%" />
-</picture>
+<sub>हाम्रो भाषा, हाम्रो अक्षर · Every drawing here is made by <a href="scripts/generate.py">one Python script</a>, redrawn daily.</sub>
 
 </div>
