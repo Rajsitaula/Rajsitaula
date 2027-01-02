@@ -253,7 +253,7 @@ def about(t, data):
     body = [rect(0, 0, w, h, 48, t["surface"])]
     body.append(text(56, 92, "नमस्ते, I'm Raj", 52, t["on"], 800))
     for i, line in enumerate([
-        "A developer in Nepal, studying Computer Science at University of the People.",
+        "A developer in Nepal and a Computer Science graduate.",
         "I like taking something people here use every day and building it properly:",
         "typing in Nepali, checking a thesis, finding a school, keeping a gym log.",
     ]):
@@ -267,7 +267,7 @@ def about(t, data):
         part += "".join(text(x + 34, 366 + n * 34, s, 21, t[fg]) for n, s in enumerate(lines))
         body.append(f'<g class="in" style="animation-delay:{i * .6}s">{part}</g>')
     css = SPIN + ".in{animation:lift 6s ease-in-out infinite}@keyframes lift{0%,30%,100%{transform:translateY(0)}12%{transform:translateY(-10px)}}"
-    return svg(w, h, "About Raj: a developer in Nepal, studying Computer Science at University of the People.", "".join(body), css)
+    return svg(w, h, "About Raj: a developer in Nepal and a Computer Science graduate.", "".join(body), css)
 
 
 def heading(t, title, shape):
@@ -510,7 +510,7 @@ def readme(widths):
         '<div align="center">',
         picture("hero", "Raj Sitaula, Nepal. Building without permission.", "100%"),
         row("links"),
-        picture("about", "About Raj: a developer in Nepal studying Computer Science at University of the People. "
+        picture("about", "About Raj: a developer in Nepal and a Computer Science graduate. "
                 "Growing Akshar and GlassDrift; web, Android, Windows and games; cares about privacy and offline-first tools.", "100%"),
         picture("h-flagship", "Flagship projects", "100%"),
         picture("akshar", "Akshar, an open-source Nepali keyboard", "100%", "https://github.com/Rajsitaula/akshar"),

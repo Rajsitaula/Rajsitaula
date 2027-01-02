@@ -10,7 +10,7 @@
 <a href="https://buymemomo.com/rajsitaula"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-links-buy-me-a-momo-dark.svg" /><img alt="Buy me a momo" src="./assets/btn-links-buy-me-a-momo-light.svg" width="166" /></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" /><img alt="About Raj: a developer in Nepal studying Computer Science at University of the People. Growing Akshar and GlassDrift; web, Android, Windows and games; cares about privacy and offline-first tools." src="./assets/about-light.svg" width="100%" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" /><img alt="About Raj: a developer in Nepal and a Computer Science graduate. Growing Akshar and GlassDrift; web, Android, Windows and games; cares about privacy and offline-first tools." src="./assets/about-light.svg" width="100%" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-flagship-dark.svg" /><img alt="Flagship projects" src="./assets/h-flagship-light.svg" width="100%" /></picture>
 
